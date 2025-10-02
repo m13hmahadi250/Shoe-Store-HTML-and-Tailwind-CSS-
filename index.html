@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nike Shoes Store</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 w-full bg-white shadow-md z-50">
+  <nav class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between">
+    
+    <!-- Logo -->
+    <div class="text-2xl font-bold text-red-500">Nike</div>
+    
+    <!-- Menu -->
+    <ul class="flex flex-col mt-4 space-y-2 w-full md:w-auto md:flex-row md:space-y-0 md:space-x-8 md:mt-0 text-gray-700 font-medium">
+      <li><a href="#home" class="hover:text-red-500">Home</a></li>
+      <li><a href="#products" class="hover:text-red-500">Products</a></li>
+      <li><a href="#reviews" class="hover:text-red-500">Reviews</a></li>
+      <li><a href="#contact" class="hover:text-red-500">Contact</a></li>
+    </ul>
+    
+  </nav>
+</header>
+
+
+  <!-- Hero Section -->
+  <section id="home" class="bg-gray-50 pt-28 pb-16" class="bg-gray-50 pt-28 pb-16">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center">
+      <div class="flex-1">
+        <h2 class="text-sm text-red-400 font-medium">Our Summer Collection</h2>
+        <h1 class="text-4xl md:text-5xl font-bold my-4">
+          The New Arrival <span class="text-red-500">Nike</span> Shoes
+        </h1>
+        <p class="text-gray-600 mb-6">Discover stylish Nike arrivals, quality comfort, and innovation for your active life.</p>
+        <button class="bg-red-500 text-white px-6 py-3 rounded-lg hover:bg-red-600 transition">Shop Now</button>
+      </div>
+      <div class="flex-1 mt-8 md:mt-0 flex justify-center">
+        <img src="https://i8.amplience.net/i/jpl/sz_680083_a?qlt=92&w=750&h=580&v=1&fmt=auto" alt="Nike Shoe" class="w-96">
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="py-16 bg-white" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-12">Our Products</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Card -->
+        <div class="bg-gray-50 rounded-xl shadow-md hover:scale-105 transition p-6 text-center">
+          <img src="https://static.nike.com/a/images/t_PDP_864_v1/f_auto,b_rgb:f5f5f5/6cad3836-8688-458c-a6c0-1a3d046dc981/custom-nike-air-force-1-mid.png" alt="Product" class="w-40 mx-auto mb-4">
+          <h3 class="text-lg font-semibold">Nike Air Force 1</h3>
+          <p class="text-gray-600 text-sm my-2">Classic comfort and modern style.</p>
+          <p class="text-xl font-bold text-red-500 mb-4">$120</p>
+          <button class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600">Buy Now</button>
+        </div>
+        <!-- Repeat two more cards -->
+        <div class="bg-gray-50 rounded-xl shadow-md hover:scale-105 transition p-6 text-center">
+          <img src="https://www.nike.com.kw/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw8f469de6/nk/417/b/e/8/a/2/417be8a2_7fe8_4861_916b_0de7d780b84b.jpg?sw=700&sh=700&sm=fit&q=100&strip=false" alt="Product" class="w-40 mx-auto mb-4">
+          <h3 class="text-lg font-semibold">Nike Pegasus</h3>
+          <p class="text-gray-600 text-sm my-2">Designed for speed and comfort.</p>
+          <p class="text-xl font-bold text-red-500 mb-4">$150</p>
+          <button class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600">Buy Now</button>
+        </div>
+        <div class="bg-gray-50 rounded-xl shadow-md hover:scale-105 transition p-6 text-center">
+          <img src="https://d2cva83hdk3bwc.cloudfront.net/fd1437-106-nike-air-jordan-1-retro-high-og-black-gs-1.jpg" alt="Product" class="w-40 mx-auto mb-4">
+          <h3 class="text-lg font-semibold">Nike Air Jordan</h3>
+          <p class="text-gray-600 text-sm my-2">Iconic basketball sneaker.</p>
+          <p class="text-xl font-bold text-red-500 mb-4">$180</p>
+          <button class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600">Buy Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="py-16 bg-gray-50" class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-12">Customer Reviews</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Review Card -->
+        <div class="bg-white rounded-xl shadow-md p-6 text-center">
+          <img src="https://m.media-amazon.com/images/M/MV5BODk3OWIyY2MtM2E0MS00OWYyLTlkNDktMzY4MTE1MDhiYzBiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" class="w-16 h-16 rounded-full mx-auto mb-4" alt="Customer">
+          <h3 class="font-semibold">Shah Rukh Khan</h3>
+          <p class="text-yellow-500">★★★★★</p>
+          <p class="text-gray-600 mt-2">Great quality shoes, super comfortable!</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6 text-center">
+          <img src="https://resizing.flixster.com/cHcqPnRh76OQEkCFesOQyJ7ZYxY=/fit-in/352x330/v2/https://resizing.flixster.com/vpi-xtSdBvad3lgHJ9aMFwnZXNo=/ems.cHJkLWVtcy1hc3NldHMvY2VsZWJyaXRpZXMvMmYxODg5MzMtODE3MS00ZTI2LThmYmYtZGVmMzE4MmI3MjRiLmpwZw==" class="w-16 h-16 rounded-full mx-auto mb-4" alt="Customer">
+          <h3 class="font-semibold">Tom Cruise</h3>
+          <p class="text-yellow-500">★★★★☆</p>
+          <p class="text-gray-600 mt-2">Stylish and durable. Totally recommend!</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6 text-center">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj9n1radT4hCnNP7blMMz1wyUtkAHfnoj92QnahtML6jNXjQGEBHLQGXKe9V0wd4XiA4woS5c3BUx7dQ7lkq2Eq5yswQjV2pOaB7SgJw" class="w-16 h-16 rounded-full mx-auto mb-4" alt="Customer">
+          <h3 class="font-semibold">Muhammad Yunus</h3>
+          <p class="text-yellow-500">★★★★★</p>
+          <p class="text-gray-600 mt-2">Perfect fit and fast delivery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section  id="contact" class="py-16 bg-white" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+      <div>
+        <h2 class="text-3xl font-bold mb-6">Contact Us</h2>
+        <p class="mb-4 text-gray-600">📍  IIUC Tools Lab , Chittagong</p>
+        <p class="mb-4 text-gray-600">📧 support@nike.com</p>
+        <p class="mb-4 text-gray-600">📞 +8801712345678</p>
+      </div>
+      <form class="space-y-4">
+        <input type="text" placeholder="Your Name" class="w-full px-4 py-2 border rounded-lg focus:outline-red-500">
+        <input type="email" placeholder="Your Email" class="w-full px-4 py-2 border rounded-lg focus:outline-red-500">
+        <textarea placeholder="Your Message" rows="4" class="w-full px-4 py-2 border rounded-lg focus:outline-red-500"></textarea>
+        <button class="bg-red-500 text-white px-6 py-3 rounded-lg hover:bg-red-600">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="bg-red-500 text-white py-12 text-center">
+    <h2 class="text-3xl font-bold mb-4">Join Our Community</h2>
+    <p class="mb-6">Subscribe now and get exclusive discounts!</p>
+    <button class="bg-white text-red-500 px-6 py-3 rounded-lg font-semibold hover:bg-gray-200">Subscribe Now</button>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-8 mt-12">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+      <p>© 2025 Nike Store. All rights reserved.</p>
+      <div class="flex space-x-6 mt-4 md:mt-0">
+        <a href="#" class="hover:text-white">Home</a>
+        <a href="#" class="hover:text-white">About</a>
+        <a href="#" class="hover:text-white">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
